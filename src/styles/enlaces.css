@@ -1,0 +1,40 @@
+.enlaces-page {
+  padding: 80px 20px 40px;
+  color: var(--text);
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+.enlace-form {
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.enlace-form input {
+  background: var(--input-bg);
+  color: var(--text);
+  border: 1px solid var(--input-border);
+}
+
+.enlace-form button {
+  background: var(--accent);
+  color: #111;
+}
+
+.enlace-card {
+  background: var(--bg-card);
+  color: var(--text);
+  border-left: 4px solid var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.enlace-card:hover {
+  box-shadow: 0 0 14px rgba(240, 165, 0, 0.3);
+}
+
+.categoria {
+  color: var(--accent);
+}
+
+

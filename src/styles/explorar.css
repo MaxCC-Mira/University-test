@@ -1,0 +1,25 @@
+.explorar-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+
+.explorar-card h3 {
+  color: var(--accent);
+}
+
+.explorar-card p {
+  color: var(--text-muted);
+}
+
+.cta-explorar {
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+
+.cta-explorar h3 {
+  color: var(--accent);
+}
+

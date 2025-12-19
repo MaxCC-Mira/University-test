@@ -1,0 +1,43 @@
+.post-form textarea,
+.post-form input {
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.post-card {
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+}
+
+.post-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.post-header h4 {
+  color: var(--accent);
+}
+
+.post-header .fecha {
+  color: var(--text-muted);
+}
+
+.post-card .texto {
+  color: var(--text);
+}
+
+.comment {
+  color: var(--text);
+}
+
+.comment-form input {
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  color: var(--text);
+}
+
+.comment-form button {
+  background: var(--accent);
+  color: #111;
+}
+

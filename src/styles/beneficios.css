@@ -1,0 +1,86 @@
+.beneficios-page {
+  padding: 80px 20px 40px;
+  color: var(--text);
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+.beneficios-header h2 {
+  color: var(--accent);
+}
+
+.beneficios-header p {
+  color: var(--text-muted);
+}
+
+/* Filtros */
+.filtro-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.filtro-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.filtro-btn.activo {
+  background: var(--accent);
+  color: #000;
+}
+
+/* Card */
+.beneficio-card {
+  background: var(--bg-card);
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.beneficio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 18px rgba(240, 165, 0, 0.25);
+}
+
+.beneficio-card h3 {
+  color: var(--accent);
+}
+
+.beneficio-card p {
+  color: var(--text);
+}
+
+.categoria {
+  background: var(--bg);
+  color: var(--accent);
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.vigencia {
+  color: var(--text-muted);
+}
+
+.btn-aplicar {
+  background: var(--accent);
+  color: #000;
+}
+
+.btn-aplicar:hover {
+  background: var(--accent-light);
+}
+
+.btn-disabled {
+  background: var(--border);
+  color: var(--text-muted);
+}
+
+.beneficio-card.expirado {
+  opacity: 0.6;
+  filter: grayscale(0.3);
+}
+

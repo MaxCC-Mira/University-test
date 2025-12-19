@@ -1,0 +1,77 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 80px);
+  background: var(--bg);
+}
+
+.register-card {
+  background: var(--bg-card);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.register-title {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: var(--accent);
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-form input,
+.register-form select {
+  padding: 12px 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 1rem;
+  background: var(--input-bg);
+  color: var(--text);
+  transition: 0.2s;
+}
+
+.register-form input::placeholder {
+  color: var(--text-muted);
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.register-btn {
+  background: var(--accent);
+  color: #111;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.register-btn:hover {
+  background: var(--accent-light);
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 30px 20px;
+    width: 90%;
+  }
+
+  .register-title {
+    font-size: 1.5rem;
+  }
+}
